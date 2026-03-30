@@ -1,0 +1,36 @@
+# DB data is written to this dir
+mongodb/
+
+# ========================
+# OS & Editors
+# ========================
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# Backend (Python / uv)
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+htmlcov/
+.coverage
+
+# ========================
+# Frontend (Vue / Vite / pnpm)
+# ========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+pnpm-debug.log*
+npm-debug.log*
+yarn-error.log*
